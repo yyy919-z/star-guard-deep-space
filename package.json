@@ -1,0 +1,7 @@
+{
+  "name": "star-guard-deep-space",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone browser arcade game",
+  "scripts": { "start": "python -m http.server 8000" }
+}
